@@ -56,6 +56,14 @@
     "badge": "Étape 1 sur 1",
     "title": "Créez votre groupe 🎄",
     "subtitle": "Quelques infos et c'est parti pour le tirage.",
+    "organizer": {
+      "title": "Vos informations",
+      "name": "Votre prénom et nom",
+      "namePlaceholder": "Ex. Marie Dupont",
+      "email": "Votre adresse email",
+      "emailPlaceholder": "marie@email.fr",
+      "helper": "Vous recevrez un lien pour voir votre tirage."
+    },
     "group": {
       "title": "Détails du groupe",
       "name": "Nom du groupe",

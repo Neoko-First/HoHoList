@@ -15,8 +15,8 @@ import { RevealGift, ProductThumb, TreeMini } from '@/components/illustrations';
 interface WishlistItem {
   id: string;
   title: string;
-  url: string;
-  price: number;
+  url: string | null;
+  estimatedPrice: number | null;
   priority: number;
 }
 
@@ -31,10 +31,9 @@ interface GiftIdea {
 
 interface DrawData {
   participantName: string;
-  group: { name: string; budget: number };
+  group: { name: string; budget: number | null };
   assignedTo: {
     name: string;
-    hint: string;
     wishlistItems: WishlistItem[];
   } | null;
   isDrawn: boolean;
@@ -68,7 +67,7 @@ export function DrawReveal({ locale: _locale, token: _token, data }: DrawRevealP
     transition: `opacity 0.5s ${delay}ms cubic-bezier(0.2,0.8,0.2,1), transform 0.55s ${delay}ms cubic-bezier(0.2,0.8,0.2,1)`,
   });
 
-  const budgetEur = data.group.budget / 100;
+  const budgetEur = data.group.budget != null ? data.group.budget / 100 : null;
 
   return (
     <>
@@ -158,9 +157,12 @@ export function DrawReveal({ locale: _locale, token: _token, data }: DrawRevealP
                 <h1 style={{ fontSize: 'clamp(2rem, 6vw, 3rem)', color: 'var(--primary)' }}>
                   {data.assignedTo?.name}
                 </h1>
-                <p className="muted center" style={{ maxWidth: '30ch', margin: 0 }}>
-                  {t('hint', { hint: data.assignedTo?.hint ?? '' })}
-                </p>
+                {data.assignedTo && data.assignedTo.wishlistItems.length > 0 && (
+                  <p className="muted center" style={{ maxWidth: '30ch', margin: 0 }}>
+                    💡 {data.assignedTo.wishlistItems.length} idée
+                    {data.assignedTo.wishlistItems.length > 1 ? 's' : ''} dans sa wishlist
+                  </p>
+                )}
               </div>
               <div
                 className="row"
@@ -172,13 +174,15 @@ export function DrawReveal({ locale: _locale, token: _token, data }: DrawRevealP
                   ...enter(450, 12),
                 }}
               >
-                <span
-                  className="badge badge-accent"
-                  style={{ fontSize: '0.95rem', padding: '0.5rem 1rem' }}
-                >
-                  <Icon name="euro" size={16} />
-                  {t('budget', { amount: budgetEur })}
-                </span>
+                {budgetEur != null && (
+                  <span
+                    className="badge badge-accent"
+                    style={{ fontSize: '0.95rem', padding: '0.5rem 1rem' }}
+                  >
+                    <Icon name="euro" size={16} />
+                    {t('budget', { amount: budgetEur })}
+                  </span>
+                )}
                 <span
                   className="badge"
                   style={{ fontSize: '0.95rem', padding: '0.5rem 1rem' }}

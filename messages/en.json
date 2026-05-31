@@ -56,6 +56,14 @@
     "badge": "Step 1 of 1",
     "title": "Create your group 🎄",
     "subtitle": "A few details and we're ready to draw!",
+    "organizer": {
+      "title": "Your information",
+      "name": "Your first and last name",
+      "namePlaceholder": "e.g. John Smith",
+      "email": "Your email address",
+      "emailPlaceholder": "john@email.com",
+      "helper": "You'll receive a link to see your draw result."
+    },
     "group": {
       "title": "Group details",
       "name": "Group name",

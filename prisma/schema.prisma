@@ -1,0 +1,78 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+model User {
+  id        String   @id @default(uuid())
+  email     String   @unique
+  name      String?
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  ownedGroups  Group[]       @relation("GroupOwner")
+  participants Participant[]
+
+  @@map("users")
+}
+
+model Group {
+  id       String    @id @default(cuid())
+  name     String
+  budget   Int?
+  drawDate DateTime? @map("draw_date")
+  isDrawn  Boolean   @default(false) @map("is_drawn")
+  createdAt DateTime @default(now()) @map("created_at")
+
+  ownerId String @map("owner_id")
+  owner   User   @relation("GroupOwner", fields: [ownerId], references: [id])
+
+  participants Participant[]
+
+  @@map("groups")
+}
+
+model Participant {
+  id          String @id @default(cuid())
+  name        String
+  email       String
+  accessToken String @unique @default(cuid()) @map("access_token")
+
+  userId String? @map("user_id")
+  user   User?   @relation(fields: [userId], references: [id])
+
+  groupId String @map("group_id")
+  group   Group  @relation(fields: [groupId], references: [id], onDelete: Cascade)
+
+  assignedToId String? @unique @map("assigned_to_id")
+  assignedTo   Participant? @relation("Assignment", fields: [assignedToId], references: [id])
+  assignedBy   Participant? @relation("Assignment")
+
+  wishlistItems WishlistItem[]
+
+  createdAt DateTime @default(now()) @map("created_at")
+
+  @@unique([groupId, email])
+  @@map("participants")
+}
+
+model WishlistItem {
+  id             String  @id @default(cuid())
+  title          String
+  url            String?
+  estimatedPrice Int?    @map("estimated_price")
+  priority       Int     @default(1)
+  isAffiliate    Boolean @default(false) @map("is_affiliate")
+
+  participantId String      @map("participant_id")
+  participant   Participant @relation(fields: [participantId], references: [id], onDelete: Cascade)
+
+  createdAt DateTime @default(now()) @map("created_at")
+
+  @@map("wishlist_items")
+}

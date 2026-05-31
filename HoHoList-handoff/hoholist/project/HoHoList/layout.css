@@ -1,0 +1,69 @@
+/* ============================================================
+   HoHoList — page layout & responsive grids
+   ============================================================ */
+
+/* Hero */
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+.hero-art { order: 2; }
+
+/* How it works */
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.4rem;
+}
+
+/* Create form */
+.form-two { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem; }
+.add-row { display: grid; grid-template-columns: 1fr 1fr auto; gap: 0.7rem; align-items: end; }
+
+/* Draw page */
+.draw-layout { display: grid; grid-template-columns: 1fr 320px; gap: 2rem; align-items: start; }
+.gift-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.1rem; }
+
+/* Wishlist */
+.wish-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 1.5rem; }
+
+/* Footer */
+.footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 2rem; }
+.footer-links { display: flex; flex-direction: column; gap: 0.5rem; align-items: flex-start; }
+.footer-links .tlink { color: var(--muted-foreground); font-weight: 500; }
+.footer-links .tlink:hover { color: var(--primary); }
+
+/* ---------- Tablet ---------- */
+@media (max-width: 900px) {
+  .hero-grid { grid-template-columns: 1fr; gap: 1.5rem; }
+  .hero-art { order: -1; }
+  .hero-copy { text-align: center; }
+  .hero-copy h1, .hero-copy p { margin-left: auto; margin-right: auto; }
+  .hero-cta { justify-content: center; }
+  .steps-grid { grid-template-columns: 1fr; }
+  .draw-layout { grid-template-columns: 1fr; }
+  .draw-aside { max-width: 360px; margin: 0 auto; width: 100%; }
+  .gift-grid { grid-template-columns: repeat(2, 1fr); }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 600px) {
+  .landing-nav .btn:not(.btn-primary) { display: none; }
+  .form-two { grid-template-columns: 1fr; }
+  .add-row { grid-template-columns: 1fr; }
+  .gift-grid { grid-template-columns: 1fr 1fr; }
+  .wish-head { flex-direction: column-reverse; align-items: flex-start; }
+  .wish-head svg { align-self: center; }
+  .footer-grid { grid-template-columns: 1fr; gap: 1.4rem; }
+  .wish-share { flex-direction: column; align-items: stretch !important; }
+  .wish-share .btn { width: 100%; }
+  .proto-nav { gap: 0; padding: 0.3rem; }
+  .proto-nav button { padding: 0.4rem 0.6rem; font-size: 0.75rem; }
+}
+
+@media (max-width: 380px) {
+  .gift-grid { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,139 @@
+{
+  "Metadata": {
+    "title": "HoHoList — Organize your Secret Santa",
+    "description": "Create your Secret Santa group in 2 minutes, draw names and share gift ideas."
+  },
+  "Home": {
+    "hero": {
+      "badge": "100% free · no complicated sign-up",
+      "title": "Organize your Secret Santa in",
+      "titleHighlight": "2 minutes",
+      "titleEmoji": "🎅",
+      "subtitle": "Create a group, invite your friends, and let the drawing magic happen. Family, friends or colleagues — everyone gets a gift!",
+      "cta": "Create a group",
+      "demo": "See a draw demo",
+      "social": "+12,000 groups already organized"
+    },
+    "howItWorks": {
+      "eyebrow": "How it works",
+      "title": "Three steps, zero hassle",
+      "steps": {
+        "create": {
+          "title": "Create your group",
+          "desc": "Give it a name, set a budget and deadline, then add participants by email."
+        },
+        "draw": {
+          "title": "Launch the draw",
+          "desc": "HoHoList secretly assigns each person who to give a gift to. Nobody sees the others' assignments."
+        },
+        "gift": {
+          "title": "Give the right gift",
+          "desc": "Everyone discovers their match, checks their wishlist and picks from handpicked gift ideas."
+        }
+      },
+      "cta": "Create my group"
+    },
+    "nav": {
+      "howItWorks": "How it works",
+      "myList": "My list",
+      "create": "Create a group"
+    },
+    "footer": {
+      "tagline": "The simple, joyful and free Secret Santa. Made with ❤️ for the holidays.",
+      "product": "Product",
+      "about": "About",
+      "createGroup": "Create a group",
+      "drawDemo": "Draw demo",
+      "myWishlist": "My wishlist",
+      "privacy": "Privacy",
+      "terms": "Terms",
+      "contact": "Contact",
+      "copyright": "© 2025 HoHoList · Happy holidays 🎄"
+    }
+  },
+  "Create": {
+    "back": "Back",
+    "badge": "Step 1 of 1",
+    "title": "Create your group 🎄",
+    "subtitle": "A few details and we're ready to draw!",
+    "group": {
+      "title": "Group details",
+      "name": "Group name",
+      "namePlaceholder": "e.g. Christmas at the Smiths",
+      "budget": "Suggested max budget",
+      "budgetHelper": "Indicative — to guide gifts.",
+      "deadline": "Draw deadline"
+    },
+    "participants": {
+      "title": "Participants",
+      "added": "added",
+      "addedPlural": "added",
+      "namePlaceholder": "First and last name",
+      "emailPlaceholder": "address@email.com",
+      "add": "Add",
+      "empty": "Add at least 3 participants to launch the draw.",
+      "needMore": "Need {count} more participant to draw.",
+      "needMorePlural": "Need {count} more participants to draw."
+    },
+    "submit": "Launch the draw 🎲",
+    "submitting": "Drawing in progress…",
+    "helper": "Each participant will receive a private link by email.",
+    "overlay": {
+      "title": "Shuffling the gifts…",
+      "subtitle": "Secret assignment in progress 🤫"
+    }
+  },
+  "Draw": {
+    "back": "Back",
+    "badge": "Private draw · {groupName}",
+    "title": "Time to find out who you're gifting!",
+    "subtitle": "Tap the gift to reveal your secret match. Shh, nobody else will see it 🤫",
+    "open": "Unwrap my gift",
+    "revealLabel": "You're gifting to…",
+    "hint": "💡 {hint}",
+    "budget": "Budget: {amount} € max",
+    "deadline": "Before Dec 20th",
+    "ideas": {
+      "eyebrow": "Gift ideas",
+      "title": "Inspired by their wishlist 🎁",
+      "viewWishlist": "See their wishlist",
+      "affiliate": "Some links are sponsored. HoHoList stays 100% free thanks to them.",
+      "addIdeas": "Add my own ideas"
+    },
+    "tip": {
+      "title": "Gift tip",
+      "text": "A personal gift beats an expensive one. Check out their wishlist!"
+    },
+    "badges": {
+      "coup": "Must-have 🎁",
+      "tendance": "Trending ✨"
+    }
+  },
+  "Wishlist": {
+    "back": "Back",
+    "badge": "My wishlist",
+    "title": "My gift ideas 🎁",
+    "subtitle": "Help your secret Santa! Add what you'd really love to receive.",
+    "share": {
+      "title": "Share your wishlist",
+      "copy": "Copy link",
+      "copied": "Copied!"
+    },
+    "add": {
+      "title": "Add an idea",
+      "itemTitle": "Idea title",
+      "itemPlaceholder": "e.g. Cast iron teapot",
+      "url": "Link (optional)",
+      "price": "Estimated price",
+      "priority": "Priority",
+      "priorityHelper": "How much do you want it?",
+      "submit": "Add to my list"
+    },
+    "list": {
+      "title": "My list ({count})",
+      "sorted": "Sorted by priority",
+      "empty": "Your list is empty. Add your first idea above!",
+      "seeLink": "See link"
+    }
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "Metadata": {
+    "title": "HoHoList — Organisez votre Secret Santa",
+    "description": "Créez votre groupe Secret Santa en 2 minutes, tirez les noms au sort et partagez vos idées cadeaux."
+  },
+  "Home": {
+    "hero": {
+      "badge": "100 % gratuit · sans inscription compliquée",
+      "title": "Organisez votre Secret Santa en",
+      "titleHighlight": "2 minutes",
+      "titleEmoji": "🎅",
+      "subtitle": "Créez un groupe, invitez vos proches, et laissez la magie du tirage opérer. Famille, amis ou collègues — tout le monde reçoit son cadeau !",
+      "cta": "Créer un groupe",
+      "demo": "Voir une démo de tirage",
+      "social": "+12 000 groupes déjà organisés"
+    },
+    "howItWorks": {
+      "eyebrow": "Comment ça marche",
+      "title": "Trois étapes, zéro prise de tête",
+      "steps": {
+        "create": {
+          "title": "Créez votre groupe",
+          "desc": "Donnez un nom, fixez un budget et une date limite, puis ajoutez les participants par e-mail."
+        },
+        "draw": {
+          "title": "Lancez le tirage",
+          "desc": "HoHoList attribue secrètement à chacun la personne à qui offrir. Personne ne voit le tirage des autres."
+        },
+        "gift": {
+          "title": "Offrez le bon cadeau",
+          "desc": "Chacun découvre son binôme, consulte sa wishlist et pioche parmi des idées cadeaux triées sur le volet."
+        }
+      },
+      "cta": "Je crée mon groupe"
+    },
+    "nav": {
+      "howItWorks": "Comment ça marche",
+      "myList": "Ma liste",
+      "create": "Créer un groupe"
+    },
+    "footer": {
+      "tagline": "Le Secret Santa simple, joyeux et gratuit. Fait avec ❤️ pour les fêtes.",
+      "product": "Produit",
+      "about": "À propos",
+      "createGroup": "Créer un groupe",
+      "drawDemo": "Démo de tirage",
+      "myWishlist": "Ma wishlist",
+      "privacy": "Confidentialité",
+      "terms": "Conditions",
+      "contact": "Contact",
+      "copyright": "© 2025 HoHoList · Joyeuses fêtes 🎄"
+    }
+  },
+  "Create": {
+    "back": "Retour",
+    "badge": "Étape 1 sur 1",
+    "title": "Créez votre groupe 🎄",
+    "subtitle": "Quelques infos et c'est parti pour le tirage.",
+    "group": {
+      "title": "Détails du groupe",
+      "name": "Nom du groupe",
+      "namePlaceholder": "Ex. Noël chez les Martin",
+      "budget": "Budget max suggéré",
+      "budgetHelper": "Indicatif — pour guider les cadeaux.",
+      "deadline": "Date limite du tirage"
+    },
+    "participants": {
+      "title": "Participants",
+      "added": "ajouté",
+      "addedPlural": "ajoutés",
+      "namePlaceholder": "Prénom et nom",
+      "emailPlaceholder": "adresse@email.fr",
+      "add": "Ajouter",
+      "empty": "Ajoutez au moins 3 participants pour lancer le tirage.",
+      "needMore": "Encore {count} participant pour pouvoir tirer.",
+      "needMorePlural": "Encore {count} participants pour pouvoir tirer."
+    },
+    "submit": "Lancer le tirage 🎲",
+    "submitting": "Tirage en cours…",
+    "helper": "Chaque participant recevra un lien privé par e-mail.",
+    "overlay": {
+      "title": "On mélange les cadeaux…",
+      "subtitle": "Attribution secrète en cours 🤫"
+    }
+  },
+  "Draw": {
+    "back": "Retour",
+    "badge": "Tirage privé · {groupName}",
+    "title": "C'est l'heure de découvrir à qui tu offres !",
+    "subtitle": "Touche le cadeau pour révéler ton binôme secret. Chut, personne d'autre ne le verra 🤫",
+    "open": "Déballer mon cadeau",
+    "revealLabel": "Tu offres à…",
+    "hint": "💡 {hint}",
+    "budget": "Budget : {amount} € max",
+    "deadline": "Avant le 20 déc.",
+    "ideas": {
+      "eyebrow": "Idées cadeaux",
+      "title": "Inspiré par sa wishlist 🎁",
+      "viewWishlist": "Voir sa liste de souhaits",
+      "affiliate": "Certains liens sont sponsorisés. HoHoList reste 100 % gratuit grâce à eux.",
+      "addIdeas": "Ajouter mes propres idées"
+    },
+    "tip": {
+      "title": "Astuce cadeau",
+      "text": "Un cadeau personnel vaut mieux qu'un cadeau cher. Jette un œil à sa wishlist !"
+    },
+    "badges": {
+      "coup": "Coup de cœur 🎁",
+      "tendance": "Tendance ✨"
+    }
+  },
+  "Wishlist": {
+    "back": "Retour",
+    "badge": "Ma liste de souhaits",
+    "title": "Mes idées cadeaux 🎁",
+    "subtitle": "Aide ton Père Noël secret ! Ajoute ce qui te ferait vraiment plaisir.",
+    "share": {
+      "title": "Partage ta wishlist",
+      "copy": "Copier le lien",
+      "copied": "Copié !"
+    },
+    "add": {
+      "title": "Ajouter une idée",
+      "itemTitle": "Titre de l'idée",
+      "itemPlaceholder": "Ex. Théière en fonte",
+      "url": "Lien (optionnel)",
+      "price": "Prix estimé",
+      "priority": "Priorité",
+      "priorityHelper": "À quel point en as-tu envie ?",
+      "submit": "Ajouter à ma liste"
+    },
+    "list": {
+      "title": "Ma liste ({count})",
+      "sorted": "Triée par priorité",
+      "empty": "Ta liste est vide. Ajoute ta première idée ci-dessus !",
+      "seeLink": "Voir le lien"
+    }
+  }
+}
